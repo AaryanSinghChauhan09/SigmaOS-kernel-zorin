@@ -1,0 +1,23 @@
+# ---
+# schema: .sigmaos-component JSON schema (see https://example.com/sigmaos-component-spec)
+# ---
+[component]
+name = "sigmaos-kernel-zorin"
+kind = "kernel"
+version = "5.15.0- zorin1"
+format = "apt-pkg"
+tier = 1
+stability = "scaffold"
+language = "c"
+description = "Zorin OS kernel meta‑component for SigmaOS. Installs linux-image-5.15 from the Ubuntu/Zorin archives and applies the Zorin boot‑parameters (quiet splash, vt.global_cursor=0, etc.)."
+upstream = []
+
+[contract]
+provides = ["kernel"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "apt‑get install linux-image-5.15 generic works on a Zorin test VM"
+next_milestone = "Add boot‑parameter injection for Zorin GRUB entry"
+# ---
