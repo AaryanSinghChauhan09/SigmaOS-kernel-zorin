@@ -9,7 +9,7 @@ version = "5.15.0- zorin1"
 format = "apt-pkg"
 id = "sigmaos-kernel-zorin"
 license = "GPL-3.0-or-later"
-description = "Zorin OS kernel meta‑component for SigmaOS. Installs linux-image-5.15 from the Ubuntu/Zorin archives and applies the Zorin boot‑parameters (quiet splash, vt.global_cursor=0, etc.).""
+description = "Zorin OS kernel meta‑component for SigmaOS. Installs linux-image-5.15 from the Ubuntu/Zorin archives and applies the Zorin boot‑parameters (quiet splash, vt.global_cursor=0, etc.)."
 
 [component.metadata]
 category = "sigmaos"
