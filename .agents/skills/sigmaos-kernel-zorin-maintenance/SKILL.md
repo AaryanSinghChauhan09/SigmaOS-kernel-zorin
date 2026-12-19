@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kernel-zorin-maintenance
-description: Maintain SigmaOS-kernel-zorin (sigmaos): Zorin OS kernel meta‑component for SigmaOS. Installs linux-image-5.15 from the Ubuntu/Zorin archives and applies the Zorin boot‑parameters (quiet splash, vt.global_cursor=0, etc.).
+description: "Maintain SigmaOS-kernel-zorin (sigmaos): Zorin OS kernel meta‑component for SigmaOS. Installs linux-image-5.15 from the Ubuntu/Zorin archives and applies the Zorin boot‑parameters (quiet splash, vt.global_cursor=0, etc.)."
 ---
 
 # SigmaOS-kernel-zorin Maintenance & Parity Skill
