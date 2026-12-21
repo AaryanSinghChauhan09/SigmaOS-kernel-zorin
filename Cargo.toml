@@ -3,7 +3,7 @@ name = "sigmaos-kernel-zorin"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: SigmaOS-kernel-zorin"
+description = "Zorin OS kernel metaâcomponent for SigmaOS. Installs linux-image-5.15 from the Ubuntu/Zorin archives and applies the Zorin bootâparameters (quiet splash, vt.global_cursor=0, etc.)."
 [[bin]]
 name = "sigmaos-kernel-zorin"
 path = "src/main.rs"
