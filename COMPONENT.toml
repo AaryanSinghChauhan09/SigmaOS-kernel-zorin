@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-kernel-zorin"
+name = "SigmaOS-kernel-zorin"
 kind = "kernel"
 version = "5.15.0- zorin1"
 format = "apt-pkg"
