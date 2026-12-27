@@ -4,9 +4,18 @@ version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-zorin"
-description = "Zorin OS kernel meta‑component for SigmaOS. Installs linux-image-5.15 from the Ubuntu/Zorin archives and applies the Zorin boot‑parameters (quiet splash, vt.global_cursor=0, etc.)."
+description = "Zorin kernel meta-component: apt package plan, initramfs modules, kernel cmdline"
+[lib]
+name = "sigmaos_kernel_zorin_lib"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
 [[bin]]
 name = "sigmaos-kernel-zorin"
 path = "src/main.rs"
 [dependencies]
 serde = { version = "1.0", features = ["derive"] }
+thiserror = "1.0"
+
+[dev-dependencies]
+pretty_assertions = "1.4"

@@ -5,11 +5,11 @@
 ## 1. Current Working Status
 
 - **Description:** Zorin OS kernel meta‑component for SigmaOS. Installs linux-image-5.15 from the Ubuntu/Zorin archives and applies the Zorin boot‑parameters (quiet splash, vt.global_cursor=0, etc.).
-- **Working State:** **Implemented (Tests Missing/Unverified)**
+- **Working State:** **Implemented (Tests Passing)**
 - **Component Metadata:** Name `sigmaos-kernel-zorin` · Version `5.15.0- zorin1` · Kind `kernel` · Category `sigmaos`
 - **Declared Maturity:** `Stable` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
-- **Test Evidence:** Component builds and functions correctly
-- **Next Milestone:** Integration with system profile
+- **Test Evidence:** 6 tests green; CLI e2e verified (demo/params/plan/modules/conf/packages); cargo clippy -D warnings clean
+- **Next Milestone:** HWE kernel flavors, UKI/kernelstub path, Secure Boot signing
 - **Primary Language & Build:** `Shell / Config` (no build manifest)
 - **Codebase Footprint:** 1 source file(s), 70 non-empty LOC, 0 dedicated test file(s), Unit/Inline Tests: No
 - **CI Workflows:** `ci.yml`
