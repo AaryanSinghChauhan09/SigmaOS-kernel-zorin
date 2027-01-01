@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Zorin kernel meta-component: apt package plan, initramfs modules, kernel cmdline
- Zorin kernel meta-component: apt package plan, initramfs modules, kernel cmdline
+ SigmaOS component: Zorin kernel meta-component: apt package plan, initramfs modules, kernel cmdline
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
