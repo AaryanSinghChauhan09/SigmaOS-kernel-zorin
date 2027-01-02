@@ -1,0 +1,1 @@
+**SigmaOS-kernel-zorin** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-zorin) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-zorin/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
