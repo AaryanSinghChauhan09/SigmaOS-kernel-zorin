@@ -1,6 +1,7 @@
 ## SigmaOS-kernel-zorin
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-kernel-zorin — Development Plan
 - [kernel-zorin_Wiki](kernel-zorin_Wiki.md) — SigmaOS-kernel-zorin Component Wiki
 
 ## Fleet
